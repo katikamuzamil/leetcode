@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/katikamuzamil/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/katikamuzamil/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/katikamuzamil/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0624-maximum-distance-in-arrays](https://github.com/katikamuzamil/leetcode/tree/master/0624-maximum-distance-in-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/katikamuzamil/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/katikamuzamil/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Hash Table
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/katikamuzamil/leetcode/tree/master/0011-container-with-most-water) |
+| [0624-maximum-distance-in-arrays](https://github.com/katikamuzamil/leetcode/tree/master/0624-maximum-distance-in-arrays) |
 ## Simulation
 |  |
 | ------- |
