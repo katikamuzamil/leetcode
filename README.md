@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/katikamuzamil/leetcode/tree/master/0007-reverse-integer) |
 | [0836-rectangle-overlap](https://github.com/katikamuzamil/leetcode/tree/master/0836-rectangle-overlap) |
 | [1510-stone-game-iv](https://github.com/katikamuzamil/leetcode/tree/master/1510-stone-game-iv) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/katikamuzamil/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0624-maximum-distance-in-arrays](https://github.com/katikamuzamil/leetcode/tree/master/0624-maximum-distance-in-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/katikamuzamil/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/katikamuzamil/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/katikamuzamil/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/katikamuzamil/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/katikamuzamil/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -78,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/katikamuzamil/leetcode/tree/master/0011-container-with-most-water) |
 | [0624-maximum-distance-in-arrays](https://github.com/katikamuzamil/leetcode/tree/master/0624-maximum-distance-in-arrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/katikamuzamil/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
