@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/katikamuzamil/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0624-maximum-distance-in-arrays](https://github.com/katikamuzamil/leetcode/tree/master/0624-maximum-distance-in-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/katikamuzamil/leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros](https://github.com/katikamuzamil/leetcode/tree/master/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/katikamuzamil/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/katikamuzamil/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/katikamuzamil/leetcode/tree/master/0011-container-with-most-water) |
 | [0624-maximum-distance-in-arrays](https://github.com/katikamuzamil/leetcode/tree/master/0624-maximum-distance-in-arrays) |
+| [2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros](https://github.com/katikamuzamil/leetcode/tree/master/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/katikamuzamil/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
