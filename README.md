@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/katikamuzamil/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/katikamuzamil/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0624-maximum-distance-in-arrays](https://github.com/katikamuzamil/leetcode/tree/master/0624-maximum-distance-in-arrays) |
+| [1992-find-all-groups-of-farmland](https://github.com/katikamuzamil/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/katikamuzamil/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/katikamuzamil/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros](https://github.com/katikamuzamil/leetcode/tree/master/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros) |
@@ -93,5 +94,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/katikamuzamil/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/katikamuzamil/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/katikamuzamil/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/katikamuzamil/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
