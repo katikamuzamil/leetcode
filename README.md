@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/katikamuzamil/leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/katikamuzamil/leetcode/tree/master/0007-reverse-integer) |
 | [0836-rectangle-overlap](https://github.com/katikamuzamil/leetcode/tree/master/0836-rectangle-overlap) |
 | [1510-stone-game-iv](https://github.com/katikamuzamil/leetcode/tree/master/1510-stone-game-iv) |
@@ -104,4 +105,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/katikamuzamil/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/katikamuzamil/leetcode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/katikamuzamil/leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
